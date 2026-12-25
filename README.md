@@ -28,7 +28,43 @@ I enjoy transforming complex business and technical requirements into well-struc
 I believe great software is built on thoughtful architecture, engineering discipline, security, and continuous improvement.
 
 ---
+## 🎓 Education & Academic Background
 
+My academic background combines technology management, cybersecurity, telecommunications engineering, and intelligent business — bringing together strategic, managerial, and technical perspectives.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Doctoral Studies</h3>
+      <strong>Ph.D. in Information Technology Management</strong><br>
+      <em>Intelligent Business</em>
+      <br><br>
+      <strong>Ph.D. in Strategic Management of Cyberspace</strong>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Master's Degree</h3>
+      <strong>M.Sc. in Electrical & Telecommunications Engineering</strong><br>
+      <em>Cryptography</em>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 Bachelor's Degree</h3>
+      <strong>B.Sc. in Electrical Engineering</strong><br>
+      <em>Electronics</em>
+    </td>
+  </tr>
+</table>
+
+### 🔬 Interdisciplinary Academic Interests
+
+- Intelligent Business & Digital Transformation
+- Information Technology Management & Strategy
+- Cyber Strategy & Governance
+- Cryptography & Information Security
+- Telecommunications & Electronic Systems
+- Technology Strategy & Enterprise Architecture
+- --
 ## 🎯 Areas of Expertise
 
 <table>
