@@ -36,7 +36,7 @@ My academic background combines technology management, cybersecurity, telecommun
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 Doctoral Studies</h3>
-      <strong>Ph.D. in Information Technology Management</strong><br>
+      <strong>Ph.D. Candidate in Information Technology Management</strong><br>
       <em>Intelligent Business</em>
       <br><br>
       <strong>Ph.D. in Strategic Management of Cyberspace</strong>
